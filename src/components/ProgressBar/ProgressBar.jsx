@@ -1,11 +1,9 @@
 const ProgressBar = ({ value }) => {
   return (
-    <div style={{ background: "#eee", height: "8px" }}>
-      <div
+    <div className="h-2 bg-gray-200 rounded-lg overflow-hidden">
+      <div className="h-full bg-indigo-600 transition-[width] duration-300 ease-in-out"
         style={{
           width: `${value}%`,
-          height: "100%",
-          background: "#4f46e5"
         }}
       />
     </div>

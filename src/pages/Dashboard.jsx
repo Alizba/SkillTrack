@@ -5,6 +5,7 @@ const Dashboard = () => {
   return (
     <div>
       <div>
+        <h1>DASHBOARD</h1>
         <DashboardStats/>
       </div>
     </div>
