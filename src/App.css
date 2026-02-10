@@ -1,4 +1,15 @@
 @import "tailwindcss";
+
+body.light {
+  background: #0f0f0f;
+  color: white;
+}
+
+body.dark {
+  background: #ffffff;
+  color: #111;
+}
+
 /* #root {
   max-width: 1280px;
   margin: 0 auto;

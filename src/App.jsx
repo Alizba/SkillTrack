@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { use, useEffect, useState } from 'react'
 import { Routes, Route , Navigate} from 'react-router-dom'
 import './App.css'
 import Layout from './components/Layout/Layout'
@@ -8,6 +8,12 @@ import DailyLog from './pages/DailyLog'
 import Insights from './pages/Insights'
 
 function App() {
+
+  const theme = localStorage.getItem('theme') || 'dark'
+
+  useEffect(()=>{
+    document.body.className = theme
+  }, [theme])
 
   return (
     <div>
